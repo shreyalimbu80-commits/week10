@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Assignment</title>
+</head>
+
+<body>
+
+<h2>Run Questions</h2>
+
+<button onclick="loadJS('num1.js')">num1</button>
+<button onclick="loadJS('num2.js')">num2</button>
+<button onclick="loadJS('num3.js')">num3</button>
+<button onclick="loadJS('num4.js')">num4</button>
+<button onclick="loadJS('num5.js')">num5</button>
+<button onclick="loadJS('num6.js')">num6</button>
+<button onclick="loadJS('num7.js')">num7</button>
+<button onclick="loadJS('num8.js')">num8</button>
+<button onclick="loadJS('num9.js')">num9</button>
+<button onclick="loadJS('num10.js')">num10</button>
+
+<hr>
+
+<h3>Q11 (Add & Display Array)</h3>
+
+<input type="text" id="text1">
+
+<input type="button" value="Add" onclick="add_element_to_array();">
+<input type="button" value="Display" onclick="display_array();">
+
+<hr>
+
+<div id="output"></div>
+
+<script src="num11.js"></script>
+
+
+<script>
+function loadJS(file) {
+
+    // clear output
+    document.getElementById("output").innerHTML = "";
+
+    // remove old script if exists
+    var oldScript = document.getElementById("dynamicScript");
+    if (oldScript) {
+        oldScript.remove();
+    }
+
+    // add new script
+    var script = document.createElement("script");
+    script.src = file;
+    script.id = "dynamicScript";
+    document.body.appendChild(script);
+}
+</script>
+
+</body>
+</html>
